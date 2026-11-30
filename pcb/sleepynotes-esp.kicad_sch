@@ -6,8 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "Sleepynote ESP Keyboard")
-		(date "2026-11-21")
-		(rev "1")
+		(date "2026-11-30")
+		(rev "3")
 		(company "Besmer Labs")
 	)
 	(lib_symbols
@@ -1416,7 +1416,7 @@
 				)
 			)
 			(property "Footprint" "esp32-wemos-d1-mini:esp32-wemos-d1-mini"
-				(at 1.524 -71.374 0)
+				(at 3.81 2.54 0)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -1425,7 +1425,7 @@
 				)
 			)
 			(property "Datasheet" "https://www.bastelgarage.ch/esp32minikit-wemos-1-591"
-				(at 0.508 -68.834 0)
+				(at 3.81 2.54 0)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -3283,6 +3283,12 @@
 		(uuid "904e1d6b-c83e-473a-9805-de70c25db064")
 	)
 	(junction
+		(at 135.89 44.45)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a2584ebd-28ed-47df-975d-dd256c1aebca")
+	)
+	(junction
 		(at 201.93 143.51)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3403,6 +3409,10 @@
 		(uuid "a8922ad8-ee04-4248-85d2-9fbb31017b09")
 	)
 	(no_connect
+		(at 105.41 97.79)
+		(uuid "b443eab2-008e-47b5-a355-801587037b81")
+	)
+	(no_connect
 		(at 132.08 57.15)
 		(uuid "b47ff209-b00c-485a-8b5e-401c9f9f50f9")
 	)
@@ -3442,6 +3452,16 @@
 	)
 	(wire
 		(pts
+			(xy 137.16 46.99) (xy 132.08 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0b6f770d-f8f4-4d0c-b594-6fb31b8517d6")
+	)
+	(wire
+		(pts
 			(xy 201.93 143.51) (xy 217.17 143.51)
 		)
 		(stroke
@@ -3469,6 +3489,26 @@
 			(type default)
 		)
 		(uuid "2f8bb6d1-562c-4eab-983a-45314f547ec7")
+	)
+	(wire
+		(pts
+			(xy 137.16 44.45) (xy 135.89 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2fed725a-d06a-4860-9374-225f407f342d")
+	)
+	(wire
+		(pts
+			(xy 135.89 44.45) (xy 132.08 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3cebf037-27d4-4339-961b-3b34f0167d74")
 	)
 	(wire
 		(pts
@@ -5528,8 +5568,8 @@
 				)
 			)
 		)
-		(property "Value" "10K"
-			(at 62.484 44.704 90)
+		(property "Value" "1k"
+			(at 62.484 44.45 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5940,7 +5980,7 @@
 				)
 			)
 		)
-		(property "Value" "10K"
+		(property "Value" "1k"
 			(at 62.484 41.91 90)
 			(effects
 				(font
@@ -6437,7 +6477,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 132.08 44.45 270)
+		(at 137.16 44.45 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -6446,7 +6486,7 @@
 		(fields_autoplaced yes)
 		(uuid "a8ffc6d6-c1a3-49b8-bbcf-061a90f32c24")
 		(property "Reference" "#PWR022"
-			(at 128.27 44.45 0)
+			(at 133.35 44.45 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6455,7 +6495,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 135.89 44.4499 90)
+			(at 140.97 44.4499 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6464,7 +6504,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 132.08 44.45 0)
+			(at 137.16 44.45 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6473,7 +6513,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 132.08 44.45 0)
+			(at 137.16 44.45 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6482,7 +6522,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 132.08 44.45 0)
+			(at 137.16 44.45 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7257,8 +7297,74 @@
 		)
 	)
 	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 135.89 44.45 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e5341b77-ac44-4ffe-bfcb-84dbd0d7156f")
+		(property "Reference" "#FLG03"
+			(at 135.89 42.545 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 135.89 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 135.89 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 135.89 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 135.89 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "00ff7891-d71c-49fd-b5ca-e23bbc0bfb1f")
+		)
+		(instances
+			(project ""
+				(path "/7bf6c614-6dcd-404a-8e85-bd3b0e6914ce"
+					(reference "#FLG03")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3V3")
-		(at 132.08 46.99 270)
+		(at 137.16 46.99 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -7267,7 +7373,7 @@
 		(fields_autoplaced yes)
 		(uuid "e7612ccf-6686-4936-912d-172e4de1f700")
 		(property "Reference" "#PWR010"
-			(at 128.27 46.99 0)
+			(at 133.35 46.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7276,7 +7382,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 135.89 46.9899 90)
+			(at 140.97 46.9899 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7285,7 +7391,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 132.08 46.99 0)
+			(at 137.16 46.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7294,7 +7400,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 132.08 46.99 0)
+			(at 137.16 46.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7303,7 +7409,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 132.08 46.99 0)
+			(at 137.16 46.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
