@@ -63,6 +63,6 @@ This part is written in Micropython and the HID messages are decoded and interpr
 | SPI CLK             | 25   |
 | SPI MOSI            | 22   |
 | SPI MISO            | 27   |
-| LDR                 |  5   |
+| LDR                 | 35   |
 | Button 1            | 26   |
 | Button 2            | 36   |
