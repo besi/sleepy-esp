@@ -7,7 +7,7 @@
 	(title_block
 		(title "Sleepynote ESP Keyboard")
 		(date "2026-11-30")
-		(rev "3")
+		(rev "1.0")
 		(company "Besmer Labs")
 	)
 	(lib_symbols
