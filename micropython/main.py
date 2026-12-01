@@ -101,6 +101,6 @@ while True:
 
     except Exception as e:
         print(f"ERROR {e}")
-        log("error.log",f"ERROR {e} --- text: {text}")
+        log("error.log",f"\nERROR {e} --- text: {text}")
         log('notes.txt', "\n" + text)
 
