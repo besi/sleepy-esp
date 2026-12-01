@@ -55,9 +55,9 @@ PCB Version 1.0
 | HID UART TX         | 09   |
 | Neopixel            | 13   |
 | Wireless Button A   |  2   |
-| Wireless Button B   |  0   |
+| Wireless Button B   | 17   |
 | Wireless Button C   |  4   |
-| Wireless Button D   | 12   |
+| Wireless Button D   | 16   |
 | Wireless Button Any | 32   |
 | I2C SDA             | 14   |
 | I2C SCL             | 33   |

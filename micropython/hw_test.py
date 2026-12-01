@@ -42,14 +42,14 @@ while False:
 from machine import Pin
 from time import sleep
 
-p1 = Pin(2, Pin.IN)
-p2 = Pin(0, Pin.IN)
-p3 = Pin(4, Pin.IN)
-p4 = Pin(12, Pin.IN)
-p5 = Pin(32, Pin.IN)
+a = Pin(2, Pin.IN)
+b = Pin(17, Pin.IN)
+c = Pin(4, Pin.IN)
+d = Pin(16, Pin.IN)
+x = Pin(32, Pin.IN)
 
 while False:
-    print(f"A={p1()}, B={p2()}, C={p3()}, D={p4()}, ANY={p5()}")
+    print(f"A={a()}, B={b()}, C={c()}, D={d()}, ANY={x()}")
     sleep(.2)
 
 ### SD CARD
