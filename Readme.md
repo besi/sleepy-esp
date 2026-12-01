@@ -49,20 +49,20 @@ This part is written in Micropython and the HID messages are decoded and interpr
 
 | Function            | GPIO |
 |:--------------------|-----:|
-| Neopixel            | 14   |
-| Wireless Button A   |  4   |
+| HID UART RX         | 10   |
+| HID UART TX         | 09   |
+| Neopixel            | 13   |
+| Wireless Button A   |  2   |
 | Wireless Button B   |  0   |
-| Wireless Button C   |  2   |
-| Wireless Button D   | 16   |
-| Wireless Button Any | 21   |
-| I2C SDA             |  9   |
-| I2C SCL             | 10   |
-| SPI CS              | 12   |
-| SPI MOSI            | 32   |
-| SPI MISO            | 27   |
+| Wireless Button C   |  4   |
+| Wireless Button D   | 12   |
+| Wireless Button Any | 32   |
+| I2C SDA             | 14   |
+| I2C SCL             | 33   |
+| SPI CS              | 21   |
 | SPI CLK             | 25   |
-| LDR                 | 36   |
-| Button 1            | 39   |
-| Button 2            | 35   |
-| Button 3            | 33   |
-| Button 4            | 34   |
+| SPI MOSI            | 22   |
+| SPI MISO            | 27   |
+| LDR                 |  5   |
+| Button 1            | 26   |
+| Button 2            | 36   |
