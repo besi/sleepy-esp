@@ -42,9 +42,9 @@ from machine import Pin
 from time import sleep
 
 a = Pin(2, Pin.IN)
-b = Pin(17, Pin.IN)
+b = Pin(19, Pin.IN)
 c = Pin(4, Pin.IN)
-d = Pin(16, Pin.IN)
+d = Pin(18, Pin.IN)
 x = Pin(32, Pin.IN)
 b1 = Pin(26, Pin.IN, Pin.PULL_UP)
 b2 = Pin(36, Pin.IN, Pin.PULL_UP)

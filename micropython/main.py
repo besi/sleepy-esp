@@ -5,21 +5,10 @@ from machine import SoftI2C
 from hid_parser import Parser
 from neopixel import NeoPixel
 
-import ssd1306
-
-uart = UART(1, baudrate=115200, tx=Pin(6), rx=Pin(5), timeout=3)
+uart = UART(2, baudrate=115200, tx=Pin(17), rx=Pin(16), timeout=5)
 brightness = 0
-i2c = SoftI2C(scl=Pin(10), sda=Pin(8))
-led = NeoPixel(Pin(7),1) # GRB
+led = NeoPixel(Pin(13),2) # GRB
 
-oled_width = 128
-oled_height = 64
-oled = None
-try:
-    oled = ssd1306.SSD1306_I2C(oled_width, oled_height, i2c, addr=61)
-except Exception:
-    pass
-brightness = 0
 max_brightness = 8
 
 p = Parser()
@@ -32,8 +21,6 @@ while debug:
     sleep(.01)
 
 text = ''
-row = 0
-row_height = 9
 
 def log(file,text):
     with open(file, 'a') as pf:
@@ -47,20 +34,8 @@ def setBrightness(delta):
     led.fill((int(v*.6), v, int(v*.15)))
     led.write()
 
-def display(text='', row=0, clear = False):
-    global oled
-    if oled:
-        if clear:
-            oled.fill(0)
-            
-        oled.text(text, 0, row)
-        oled.show()
 
 setBrightness(0)
-
-display('Welcome',0)
-sleep(0.5)
-display(clear=True)
 
 
 while True:
@@ -76,8 +51,6 @@ while True:
                     log('notes.txt', "\n" + text)
                     text = ''
                     s = ''
-                    row = 0
-                    display(clear=True)
                 elif s == '{BACKSPACE}':
                     s = ''
                     text = text[:-1]
@@ -92,10 +65,8 @@ while True:
                     print("")
                     s = ''
                     text = ''
-                    row += row_height
 
                 text += s
-                display(text,row)
                 print(s, end='')
         sleep(.2)
 

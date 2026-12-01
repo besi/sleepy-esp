@@ -3327,6 +3327,10 @@
 		(uuid "18c1e6d4-e099-497a-ab9d-fa6abea36084")
 	)
 	(no_connect
+		(at 105.41 54.61)
+		(uuid "2070bb02-b950-43e2-a145-c05ebee37de2")
+	)
+	(no_connect
 		(at 58.42 49.53)
 		(uuid "2c372074-8de3-49b8-af2e-7c1e4a5fd671")
 	)
@@ -3351,12 +3355,12 @@
 		(uuid "3dbd9878-ecd2-4495-9c1c-0794c5cc5b4a")
 	)
 	(no_connect
-		(at 105.41 74.93)
-		(uuid "5d193a8d-04ec-4dff-b412-c0faaa831fe6")
-	)
-	(no_connect
 		(at 132.08 72.39)
 		(uuid "602972e1-47de-4cc5-8f2a-ce2932539acc")
+	)
+	(no_connect
+		(at 105.41 57.15)
+		(uuid "64bad372-6d6b-4820-9673-645aa36c0d6f")
 	)
 	(no_connect
 		(at 105.41 59.69)
@@ -3421,10 +3425,6 @@
 	(no_connect
 		(at 132.08 57.15)
 		(uuid "b47ff209-b00c-485a-8b5e-401c9f9f50f9")
-	)
-	(no_connect
-		(at 105.41 72.39)
-		(uuid "c1ae153b-de12-4ccc-8eb1-4799e82df425")
 	)
 	(no_connect
 		(at 58.42 54.61)
@@ -3955,7 +3955,7 @@
 	)
 	(global_label "HID_MESSAGES"
 		(shape input)
-		(at 105.41 57.15 180)
+		(at 105.41 67.31 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3965,7 +3965,7 @@
 		)
 		(uuid "7d19142b-f980-4922-bf6e-26ef695fcb00")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 88.5154 57.15 0)
+			(at 88.5154 67.31 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3977,7 +3977,7 @@
 	)
 	(global_label "BUTTON_B"
 		(shape input)
-		(at 105.41 69.85 180)
+		(at 105.41 74.93 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3987,7 +3987,7 @@
 		)
 		(uuid "82193bcd-6652-45bc-9c0c-c9f2278ea614")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 92.9905 69.85 0)
+			(at 92.9905 74.93 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4175,7 +4175,7 @@
 	)
 	(global_label "BUTTON_D"
 		(shape input)
-		(at 105.41 67.31 180)
+		(at 105.41 72.39 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4185,7 +4185,7 @@
 		)
 		(uuid "c0086519-a1c9-44e3-8a82-c40a085068be")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 92.9905 67.31 0)
+			(at 92.9905 72.39 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4351,7 +4351,7 @@
 	)
 	(global_label "SEND_COMMANDS"
 		(shape output)
-		(at 105.41 54.61 180)
+		(at 105.41 69.85 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4361,7 +4361,7 @@
 		)
 		(uuid "ed3a2062-c961-43ef-aecc-420ce637fd96")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 86.0963 54.61 0)
+			(at 86.0963 69.85 0)
 			(effects
 				(font
 					(size 1.27 1.27)

@@ -51,13 +51,13 @@ PCB Version 1.0
 
 | Function            | GPIO |
 |:--------------------|-----:|
-| HID UART RX         | 10   |
-| HID UART TX         | 09   |
+| HID UART RX         | 16   |
+| HID UART TX         | 17   |
 | Neopixel            | 13   |
 | Wireless Button A   |  2   |
-| Wireless Button B   | 17   |
+| Wireless Button B   | 19   |
 | Wireless Button C   |  4   |
-| Wireless Button D   | 16   |
+| Wireless Button D   | 18   |
 | Wireless Button Any | 32   |
 | I2C SDA             | 14   |
 | I2C SCL             | 33   |
