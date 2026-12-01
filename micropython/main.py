@@ -7,7 +7,7 @@ from neopixel import NeoPixel
 
 uart = UART(2, baudrate=115200, tx=Pin(17), rx=Pin(16), timeout=5)
 brightness = 0
-led = NeoPixel(Pin(13),2) # GRB
+led = NeoPixel(Pin(13),2)
 
 max_brightness = 8
 
@@ -31,7 +31,7 @@ def setBrightness(delta):
     brightness = min(brightness + delta,8)
     brightness = max(brightness, 0)
     v = (brightness * 255) // max_brightness
-    led.fill((int(v*.6), v, int(v*.15)))
+    led.fill((v, int(v*.7),int(v*.4)))
     led.write()
 
 
