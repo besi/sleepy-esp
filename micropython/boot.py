@@ -27,10 +27,10 @@ if not wlan.isconnected():
     ## sort APs by signal strength
     ap_list.sort(key=lambda ap: ap[3], reverse=True)
     ## filter only trusted APs
-    ap_list = list(filter(lambda ap: ap[0].decode('UTF-8') in
+    ap_list = list(filter(lambda ap: ap[0].decode('utf-8') in
               secrets.wifi.aps.keys(), ap_list))
     for ap in ap_list:
-        essid = ap[0].decode('UTF-8')
+        essid = ap[0].decode('utf-8').strip()
         if not wlan.isconnected():
             print('connecting to "', essid, end='"')
             wlan.connect(essid, secrets.wifi.aps[essid])
