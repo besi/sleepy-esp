@@ -47,6 +47,8 @@ This part is written in Micropython and the HID messages are decoded and interpr
 
 ## Pinout of the Micropython ESP
 
+PCB Version 1.0
+
 | Function            | GPIO |
 |:--------------------|-----:|
 | HID UART RX         | 10   |
