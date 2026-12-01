@@ -1,4 +1,16 @@
+### BME280
+# import mip
+# mip.install("github:robert-hh/BME280")
 
+from machine import I2C, Pin
+import bme280_float as bme280
+from time import sleep
+
+i2c = I2C(0, sda=Pin(14), scl=Pin(33))
+bme = bme280.BME280(i2c=i2c)
+
+while True:
+    print(bme.values)
 
 
 ### Neopixel
