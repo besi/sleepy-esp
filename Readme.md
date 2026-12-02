@@ -68,3 +68,8 @@ PCB Version 1.0
 | LDR                 | 35   |
 | Button 1            | 26   |
 | Button 2            | 36   |
+
+## Testing the code
+
+    cd micropython
+    python -m unittest discover
