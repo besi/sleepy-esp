@@ -1,8 +1,10 @@
-from network import WLAN, STA_IF, AP_IF
+from network import WLAN, STA_IF, AP_IF, hostname
 from time import sleep_ms
 import secrets
 import machine
 import utime
+
+hostname('sleepy-esp')
 
 def try_connection(timeout = 12):
 
@@ -32,7 +34,7 @@ if not wlan.isconnected():
     for ap in ap_list:
         essid = ap[0].decode('utf-8').strip()
         if not wlan.isconnected():
-            print('connecting to "', essid, end='"')
+            print(f"Connecting to \"{essid}\"")
             wlan.connect(essid, secrets.wifi.aps[essid])
             print(try_connection())
 
