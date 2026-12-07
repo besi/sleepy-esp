@@ -17,6 +17,7 @@ class Parser(object):
         return res
 
     def reset(self):
+        self.current = ''
         self.result = ''
         self.dirty = False
         self.new_keys = []
@@ -58,13 +59,18 @@ class Parser(object):
         self.new_keys = []
 
     def put(self, string):
+        self.current += string
+
+        if "\n" in self.current:
+            string = self.current.split("\n")[0]
+            self.current = self.current.split("\n")[1]
 
         if self.flushable(string):
             if not self.dirty:
                 self.flush()
-
         else:
-            self.extract(string)
+            if len(string) == 27:
+                self.extract(string)
 
 
 class Message:

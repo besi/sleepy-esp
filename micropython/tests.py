@@ -7,6 +7,14 @@ class TestStringMethods(unittest.TestCase):
     def marker(self, p):
         p.put('HID-00-00-00-00-00-00-00-00')  # marker
 
+    def testScattered(self):
+        p = Parser()
+        p.put('HID-00-')
+        p.put('00-04-00-')
+        p.put('00-00-00-00\n')
+        self.marker(p)
+        self.assertEqual("a", p.read())
+
     def testAll(self):
         p = Parser()
         p.put('HID-00-00-00-00-00-00-00-00')  # marker
