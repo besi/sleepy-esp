@@ -165,7 +165,7 @@
 		(descr "Through hole straight pin header, 1x03, 2.54mm pitch, single row")
 		(tags "Through hole pin header THT 1x03 2.54mm single row")
 		(property "Reference" "J2"
-			(at 0 -2.33 360)
+			(at 0 -2.33 0)
 			(layer "F.SilkS")
 			(uuid "20245331-e736-40dd-8586-4d8d81b85b9b")
 			(effects
@@ -176,7 +176,7 @@
 			)
 		)
 		(property "Value" "BOOT"
-			(at 0 7.41 360)
+			(at 0 7.41 0)
 			(layer "F.Fab")
 			(uuid "58b31894-5e0d-4a57-a86c-e9f9238edf24")
 			(effects
@@ -4443,13 +4443,13 @@
 		)
 		(model "${KIPRJMOD}/lib/esp32-wemos-d1-mini/esp32-wemos-d1-mini.step"
 			(offset
-				(xyz 137.25 42.7 -28.73)
+				(xyz 0 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -90 0 0)
+				(xyz 0 0 -90)
 			)
 		)
 	)
