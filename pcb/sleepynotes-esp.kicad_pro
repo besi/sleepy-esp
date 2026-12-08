@@ -37,9 +37,9 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 0.0,
-          "height": 0.45,
-          "width": 3.0
+          "drill": 1.0,
+          "height": 2.5,
+          "width": 1.7
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -58,7 +58,10 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        "copper_edge_clearance|73314299|111058375|47e87961-6464-43a5-9979-8ff9c074a01d|fc9ae3a8-ac5c-4111-97e1-74c434b263a8",
+        "lib_footprint_mismatch|118415000|79045000|a20942ca-90b0-4de0-bdfb-77e96fe4078c|00000000-0000-0000-0000-000000000000"
+      ],
       "meta": {
         "version": 2
       },
@@ -111,7 +114,7 @@
         "tracks_crossing": "error",
         "unconnected_items": "error",
         "unresolved_variable": "error",
-        "via_dangling": "warning",
+        "via_dangling": "ignore",
         "zones_intersect": "error"
       },
       "rules": {
@@ -229,9 +232,7 @@
     "equivalence_files": []
   },
   "erc": {
-    "erc_exclusions": [
-      "lib_symbol_issues|2108200|1016000|25e3aa68-3ca6-4fd0-a1cf-38a35d7856af|00000000-0000-0000-0000-000000000000|||"
-    ],
+    "erc_exclusions": [],
     "meta": {
       "version": 0
     },
@@ -484,7 +485,7 @@
       "plot": "plot",
       "pos_files": "",
       "specctra_dsn": "",
-      "step": "sleepynotes-esp-pcb.step",
+      "step": "sleepynotes-esp-pcb-round.step",
       "svg": "",
       "vrml": ""
     },
