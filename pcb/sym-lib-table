@@ -4,4 +4,5 @@
   (lib (name "rx480")(type "KiCad")(uri "${KIPRJMOD}/lib/rx480/rx480.kicad_sym")(options "")(descr ""))
   (lib (name "bme280")(type "KiCad")(uri "${KIPRJMOD}/lib/bme280/bme280.kicad_sym")(options "")(descr ""))
   (lib (name "esp32s3-supermini")(type "KiCad")(uri "${KIPRJMOD}/lib/esp32s3-supermini/esp32s3-supermini.kicad_sym")(options "")(descr ""))
+  (lib (name "ftdi-connector")(type "KiCad")(uri "${KIPRJMOD}/lib/ftdi-connector/ftdi-connector.kicad_sym")(options "")(descr ""))
 )

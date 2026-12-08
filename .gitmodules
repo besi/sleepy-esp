@@ -13,3 +13,6 @@
 [submodule "pcb/lib/esp32s3-supermini"]
 	path = pcb/lib/esp32s3-supermini
 	url = https://github.com/besi/kicad-esp32s3-supermini
+[submodule "pcb/lib/ftdi-connector"]
+	path = pcb/lib/ftdi-connector
+	url = https://github.com/besi/kicad-ftdi-connector
