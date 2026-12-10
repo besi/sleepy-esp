@@ -19,7 +19,7 @@ def log(file,text):
     with open(file, 'a') as pf:
         pf.write(text)
 
-def setBrightness(delta):
+def setBrightness(delta = 0):
     global brightness
     brightness = min(brightness + delta,8)
     brightness = max(brightness, 0)
@@ -43,6 +43,9 @@ while True:
                 if s=='{ESC}':
                     log('notes.txt', "\n" + text)
                     text = ''
+                    brightness = 0
+                    setBrightness()
+                    s = ''
                     s = ''
                 elif s == '{BACKSPACE}':
                     s = ''
