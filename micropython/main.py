@@ -4,6 +4,7 @@ from machine import Pin, UART
 from machine import SoftI2C
 from hid_parser import Parser
 from neopixel import NeoPixel
+from random import random
 
 uart = UART(2, baudrate=115200, tx=Pin(17), rx=Pin(16), timeout=5)
 brightness = 0
@@ -46,6 +47,13 @@ while True:
                     brightness = 0
                     setBrightness()
                     s = ''
+                elif s == '{F5}':
+                    v = round(random())
+                    setBrightness(max(brightness, 1))
+                    yes = v * (2 ** brightness)
+                    no = (1-v) * (2 ** brightness)
+                    led.fill((no,yes,0))
+                    led.write()
                     s = ''
                 elif s == '{BACKSPACE}':
                     s = ''
