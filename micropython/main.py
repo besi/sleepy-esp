@@ -12,13 +12,6 @@ led = NeoPixel(Pin(13),2)
 max_brightness = 8
 
 p = Parser()
-debug = False
-
-while debug:
-    while uart.any():    
-        line = uart.readline()
-        if line: print(line.decode().strip())
-    sleep(.01)
 
 text = ''
 
