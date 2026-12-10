@@ -24,7 +24,7 @@ def setBrightness(delta):
     brightness = min(brightness + delta,8)
     brightness = max(brightness, 0)
     v = 2 ** brightness -1
-    led.fill((v, ceil(v*.5),ceil(v*.3)))
+    led.fill((v, ceil(v*.4),ceil(v*.2)))
     led.write()
 
 
