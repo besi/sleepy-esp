@@ -3312,6 +3312,12 @@
 		(color 0 0 0 0)
 		(uuid "f933844d-a9dd-4a3d-b796-a5efe5aae608")
 	)
+	(junction
+		(at 151.13 107.95)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fde96417-97ee-4887-ba43-a2f1298b7606")
+	)
 	(no_connect
 		(at 187.96 111.76)
 		(uuid "06239886-3ca4-43fd-bd66-4e0e1206a2fe")
@@ -3319,6 +3325,10 @@
 	(no_connect
 		(at 105.41 90.17)
 		(uuid "18c1e6d4-e099-497a-ab9d-fa6abea36084")
+	)
+	(no_connect
+		(at 105.41 54.61)
+		(uuid "2070bb02-b950-43e2-a145-c05ebee37de2")
 	)
 	(no_connect
 		(at 58.42 49.53)
@@ -3345,16 +3355,16 @@
 		(uuid "3dbd9878-ecd2-4495-9c1c-0794c5cc5b4a")
 	)
 	(no_connect
-		(at 105.41 67.31)
-		(uuid "4f32d926-39ea-428d-a31d-8b915d433754")
-	)
-	(no_connect
-		(at 105.41 74.93)
-		(uuid "5d193a8d-04ec-4dff-b412-c0faaa831fe6")
-	)
-	(no_connect
 		(at 132.08 72.39)
 		(uuid "602972e1-47de-4cc5-8f2a-ce2932539acc")
+	)
+	(no_connect
+		(at 105.41 57.15)
+		(uuid "64bad372-6d6b-4820-9673-645aa36c0d6f")
+	)
+	(no_connect
+		(at 105.41 59.69)
+		(uuid "663722ce-f2e3-45ba-87a8-df80120333b4")
 	)
 	(no_connect
 		(at 33.02 54.61)
@@ -3389,12 +3399,12 @@
 		(uuid "8efa5c8f-6151-4aa5-9e65-6a2cdcba43bb")
 	)
 	(no_connect
-		(at 58.42 59.69)
-		(uuid "9cada051-2172-46f3-b23e-d57a38646141")
+		(at 105.41 44.45)
+		(uuid "9ac9c4e4-64e1-4965-8eee-6b876d50dad4")
 	)
 	(no_connect
-		(at 105.41 69.85)
-		(uuid "a002bcf8-a0ce-4ace-8e58-f423be245346")
+		(at 58.42 59.69)
+		(uuid "9cada051-2172-46f3-b23e-d57a38646141")
 	)
 	(no_connect
 		(at 132.08 82.55)
@@ -3415,10 +3425,6 @@
 	(no_connect
 		(at 132.08 57.15)
 		(uuid "b47ff209-b00c-485a-8b5e-401c9f9f50f9")
-	)
-	(no_connect
-		(at 105.41 72.39)
-		(uuid "c1ae153b-de12-4ccc-8eb1-4799e82df425")
 	)
 	(no_connect
 		(at 58.42 54.61)
@@ -3482,6 +3488,16 @@
 	)
 	(wire
 		(pts
+			(xy 149.86 107.95) (xy 151.13 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "237be324-68da-40b4-9e80-04d351b7da54")
+	)
+	(wire
+		(pts
 			(xy 186.69 143.51) (xy 201.93 143.51)
 		)
 		(stroke
@@ -3509,6 +3525,16 @@
 			(type default)
 		)
 		(uuid "3cebf037-27d4-4339-961b-3b34f0167d74")
+	)
+	(wire
+		(pts
+			(xy 149.86 114.3) (xy 151.13 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5e19ea3f-3fda-4cef-a8f6-5f8c0872cf9b")
 	)
 	(wire
 		(pts
@@ -3797,7 +3823,7 @@
 	)
 	(global_label "BUTTON_2"
 		(shape input)
-		(at 149.86 102.87 180)
+		(at 149.86 107.95 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3807,7 +3833,7 @@
 		)
 		(uuid "63b38516-70c9-44d1-898a-7d1d1c838865")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 137.501 102.87 0)
+			(at 137.501 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3929,7 +3955,7 @@
 	)
 	(global_label "HID_MESSAGES"
 		(shape input)
-		(at 105.41 57.15 180)
+		(at 105.41 67.31 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3939,7 +3965,7 @@
 		)
 		(uuid "7d19142b-f980-4922-bf6e-26ef695fcb00")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 88.5154 57.15 0)
+			(at 88.5154 67.31 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3951,7 +3977,7 @@
 	)
 	(global_label "BUTTON_B"
 		(shape input)
-		(at 105.41 44.45 180)
+		(at 105.41 74.93 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3961,7 +3987,7 @@
 		)
 		(uuid "82193bcd-6652-45bc-9c0c-c9f2278ea614")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 92.9905 44.45 0)
+			(at 92.9905 74.93 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4039,7 +4065,7 @@
 	)
 	(global_label "BUTTON_1"
 		(shape input)
-		(at 149.86 96.52 180)
+		(at 149.86 114.3 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4049,7 +4075,7 @@
 		)
 		(uuid "97c12656-cc48-42f0-bcf1-efa7790caac8")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 137.501 96.52 0)
+			(at 137.501 114.3 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4149,7 +4175,7 @@
 	)
 	(global_label "BUTTON_D"
 		(shape input)
-		(at 105.41 59.69 180)
+		(at 105.41 72.39 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4159,7 +4185,7 @@
 		)
 		(uuid "c0086519-a1c9-44e3-8a82-c40a085068be")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 92.9905 59.69 0)
+			(at 92.9905 72.39 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4325,7 +4351,7 @@
 	)
 	(global_label "SEND_COMMANDS"
 		(shape output)
-		(at 105.41 54.61 180)
+		(at 105.41 69.85 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4335,7 +4361,7 @@
 		)
 		(uuid "ed3a2062-c961-43ef-aecc-420ce637fd96")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 86.0963 54.61 0)
+			(at 86.0963 69.85 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4702,6 +4728,76 @@
 			(project ""
 				(path "/7bf6c614-6dcd-404a-8e85-bd3b0e6914ce"
 					(reference "TP2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 151.13 104.14 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "18b0ecc3-520f-4070-a8f0-f4789af6c8c3")
+		(property "Reference" "R5"
+			(at 153.67 102.8699 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10K"
+			(at 153.67 105.4099 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
+			(at 149.352 104.14 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 151.13 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 151.13 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "5b42fb6b-16ac-4719-9ff8-0b941350cb09")
+		)
+		(pin "1"
+			(uuid "a05f1481-0875-4f6c-bea0-6d10f8e458cd")
+		)
+		(instances
+			(project "sleepynotes-esp"
+				(path "/7bf6c614-6dcd-404a-8e85-bd3b0e6914ce"
+					(reference "R5")
 					(unit 1)
 				)
 			)
@@ -5337,7 +5433,8 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 160.02 96.52 90)
+		(at 161.29 114.3 90)
+		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5346,7 +5443,7 @@
 		(fields_autoplaced yes)
 		(uuid "30f62fb4-fe10-4421-9b5f-1e58abf6d426")
 		(property "Reference" "#PWR018"
-			(at 166.37 96.52 0)
+			(at 167.64 114.3 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5355,7 +5452,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 163.83 96.5199 90)
+			(at 165.1 114.3001 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5364,7 +5461,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 160.02 96.52 0)
+			(at 161.29 114.3 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5373,7 +5470,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 160.02 96.52 0)
+			(at 161.29 114.3 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5382,7 +5479,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 160.02 96.52 0)
+			(at 161.29 114.3 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5679,6 +5776,72 @@
 			(project "sleepynotes-esp"
 				(path "/7bf6c614-6dcd-404a-8e85-bd3b0e6914ce"
 					(reference "H5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 151.13 100.33 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "561dccf8-cd68-4ece-8ae4-46b4bb462f9d")
+		(property "Reference" "#PWR025"
+			(at 151.13 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 151.13 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 151.13 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 151.13 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 151.13 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "4f18e153-9f97-4249-9b48-28ff8ca89fcd")
+		)
+		(instances
+			(project "sleepynotes-esp"
+				(path "/7bf6c614-6dcd-404a-8e85-bd3b0e6914ce"
+					(reference "#PWR025")
 					(unit 1)
 				)
 			)
@@ -6610,7 +6773,8 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 160.02 102.87 90)
+		(at 161.29 107.95 90)
+		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -6619,7 +6783,7 @@
 		(fields_autoplaced yes)
 		(uuid "937c0bb0-b428-4570-bd72-96bc66aaf5bb")
 		(property "Reference" "#PWR019"
-			(at 166.37 102.87 0)
+			(at 167.64 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6628,7 +6792,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 163.83 102.8699 90)
+			(at 165.1 107.9501 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6637,7 +6801,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 160.02 102.87 0)
+			(at 161.29 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6646,7 +6810,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 160.02 102.87 0)
+			(at 161.29 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6655,7 +6819,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 160.02 102.87 0)
+			(at 161.29 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6952,7 +7116,8 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 154.94 96.52 0)
+		(at 156.21 114.3 0)
+		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -6960,7 +7125,7 @@
 		(dnp no)
 		(uuid "c3153d47-0931-4915-b8f0-c5c9e7e78123")
 		(property "Reference" "SW1"
-			(at 155.194 92.456 0)
+			(at 156.464 118.364 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6968,7 +7133,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 154.94 91.44 0)
+			(at 156.21 119.38 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6977,7 +7142,7 @@
 			)
 		)
 		(property "Footprint" "Button_Switch_THT:SW_PUSH_6mm_H7.3mm"
-			(at 154.94 91.44 0)
+			(at 156.21 119.38 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6986,7 +7151,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 154.94 91.44 0)
+			(at 156.21 119.38 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6995,7 +7160,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 154.94 96.52 0)
+			(at 156.21 114.3 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7299,7 +7464,8 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 154.94 102.87 0)
+		(at 156.21 107.95 0)
+		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -7307,7 +7473,7 @@
 		(dnp no)
 		(uuid "d63d2aa2-c8ad-4cf8-bf54-5ab962afbe59")
 		(property "Reference" "SW2"
-			(at 155.194 98.806 0)
+			(at 156.464 112.014 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7315,7 +7481,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 154.94 97.79 0)
+			(at 156.21 113.03 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7324,7 +7490,7 @@
 			)
 		)
 		(property "Footprint" "Button_Switch_THT:SW_PUSH_6mm_H7.3mm"
-			(at 154.94 97.79 0)
+			(at 156.21 113.03 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7333,7 +7499,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 154.94 97.79 0)
+			(at 156.21 113.03 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7342,7 +7508,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 154.94 102.87 0)
+			(at 156.21 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)

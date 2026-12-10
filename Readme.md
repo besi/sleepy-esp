@@ -1,5 +1,7 @@
 # Sleepynotes for ESP
 
+![](sleepy-esp.png)
+
 Take sleepy notes without looking at a screen.
 
 ## Architecture
@@ -51,13 +53,13 @@ PCB Version 1.0
 
 | Function            | GPIO |
 |:--------------------|-----:|
-| HID UART RX         | 10   |
-| HID UART TX         | 09   |
-| Neopixel            | 13   |
+| HID UART RX         | 16   |
+| HID UART TX         | 17   |
+| Neopixel            |13,26 |
 | Wireless Button A   |  2   |
-| Wireless Button B   |  0   |
+| Wireless Button B   | 19   |
 | Wireless Button C   |  4   |
-| Wireless Button D   | 12   |
+| Wireless Button D   | 18   |
 | Wireless Button Any | 32   |
 | I2C SDA             | 14   |
 | I2C SCL             | 33   |
@@ -68,3 +70,8 @@ PCB Version 1.0
 | LDR                 | 35   |
 | Button 1            | 26   |
 | Button 2            | 36   |
+
+## Testing the code
+
+    cd micropython
+    python -m unittest discover

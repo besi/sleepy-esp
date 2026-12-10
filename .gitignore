@@ -51,3 +51,4 @@ fab
 **/sdkconfig
 **/sdkconfig.old
 .idea
+**/secrets.py
