@@ -52,6 +52,8 @@ mapping = {
     0x3b: "{BRIGHTNESS_UP}",
     0x3c: "{EXPOSE}",
     0x3d: "{DASHBOARD}",
+    0x3e: "{F5}",
+    0x3f: "{F6}",
     0x40: "{REWIND}",
     0x41: "{PLAY_PAUSE}",
     0x42: "{FORWARD}",
