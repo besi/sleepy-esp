@@ -7,6 +7,12 @@ class TestStringMethods(unittest.TestCase):
     def marker(self, p):
         p.put('HID-00-00-00-00-00-00-00-00')  # marker
 
+    def testImmediateFlush(self):
+        p = Parser()
+        p.put('HID-00-00-1a-08-15-00-00-00')
+        self.assertEqual("wer", p.read())
+
+
     def testScattered(self):
         p = Parser()
         p.put('HID-00-')
