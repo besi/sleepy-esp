@@ -50,8 +50,9 @@ while True:
                     s = ''
                 elif s == '{F5}':
                     v = round(random())
-                    yes = v * (2 ** brightness+1)
-                    no = (1-v) * (2 ** brightness+1)
+                    brightness = max(1, brightness)
+                    yes = v * (2 ** brightness-1)
+                    no = (1-v) * (2 ** brightness-1)
                     led.fill((no,yes,0))
                     led.write()
                     s = ''
