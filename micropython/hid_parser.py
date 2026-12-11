@@ -1,4 +1,6 @@
 from hid_mapping import mapping, uppercase_mapping
+
+
 class Parser(object):
 
     @staticmethod
@@ -8,76 +10,56 @@ class Parser(object):
             return m[byte]
         return ''
 
+    @staticmethod
+    def find_diff(array_a, array_b):
+        return [e for e in array_a if e not in array_b]
+
     def __init__(self):
         self.reset()
+
+    def reset(self):
+        self.lastKeys = []
+        self.result = ''
+        self.currentSnippet = ''
+
+    def process_and_extract_hid_message(self, snippet):
+        self.currentSnippet += snippet
+        if "\n" in self.currentSnippet:
+            snippet = self.currentSnippet.split("\n")[0]
+            self.currentSnippet = self.currentSnippet.split("\n")[1]
+
+        if not 'HID-' in snippet:
+            return False
+
+        if len(snippet) == 27:
+            return snippet
+
+        return False
+
+    def extract_keys(self, hid_message):
+        strings = hid_message.split('-')[1:]
+        bytes = list(map(lambda i: int(i, 16) if i != '00' else None, strings))
+
+        modifier = bytes[0]
+
+        keys = bytes[1:]  # ignore modifier byte
+        keys = [x for x in keys if x is not None]  # skip empty entries
+
+        new_keys = Parser.find_diff(keys, self.lastKeys)
+        self.lastKeys = keys  # save for the next comparison
+
+        for k in new_keys:
+            self.result += Parser.map(k, modifier)
+
+    def put(self, snippet):
+        hid_message = self.process_and_extract_hid_message(snippet)
+        if hid_message:
+            self.extract_keys(hid_message)
 
     def read(self):
         res = self.result
         self.result = ''
         return res
-
-    def reset(self):
-        self.current = ''
-        self.result = ''
-        self.dirty = False
-        self.new_keys = []
-        self.modifier = None
-
-    def updateKeys(self,keys):
-        for k in keys:
-            if k not in self.new_keys:
-                self.new_keys.append(k)
-
-    def flushable(self, string):
-        if string == 'HID-00-00-00-00-00-00-00-00' or string == 'HID-02-00-00-00-00-00-00-00' or string == 'HID-20-00-00-00-00-00-00-00':
-            return True
-        return False
-
-
-    def extract(self, string):
-        if not 'HID-' in string:
-            return
-        try:
-            strings = string.split('-')[1:]
-            bytes = list(map(lambda i: int(i, 16) if i != '00' else None, strings))
-
-            self.modifier = bytes[0]
-
-            keys = bytes[1:] # ignore modifier byte
-            keys = [x for x in keys if x is not None] # skip empty entries
-            self.updateKeys(keys)
-
-        except Exception as e: 
-            # silently ignore any parsing errors and reset the parser
-            self.reset()
-            pass
-
-    def flush(self):
-        for k in self.new_keys:
-            if(k):
-                self.result += Parser.map(k, self.modifier)
-        self.new_keys = []
-
-    def put(self, string):
-        self.current += string
-
-        if "\n" in self.current:
-            string = self.current.split("\n")[0]
-            self.current = self.current.split("\n")[1]
-
-        if self.flushable(string):
-            if not self.dirty:
-                self.flush()
-        else:
-            if len(string) == 27:
-                self.extract(string)
-
-
-class Message:
-    def __init__(self, string):
-        self.marker = 0x00
-        self.keys = []
-        # Parse from the string
 
 
 if __name__ == '__main__':
