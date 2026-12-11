@@ -5,7 +5,7 @@ from machine import SoftI2C
 from hid_parser import Parser
 from neopixel import NeoPixel
 from random import random
-import config
+from config import config
 
 uart = UART(2, baudrate=115200, tx=Pin(17), rx=Pin(16), timeout=5)
 brightness = 0
