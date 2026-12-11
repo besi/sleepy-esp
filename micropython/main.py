@@ -5,10 +5,11 @@ from machine import SoftI2C
 from hid_parser import Parser
 from neopixel import NeoPixel
 from random import random
+import config
 
 uart = UART(2, baudrate=115200, tx=Pin(17), rx=Pin(16), timeout=5)
 brightness = 0
-led = NeoPixel(Pin(13),2)
+led = NeoPixel(Pin(config.neopixel_pin),7)
 
 max_brightness = 8 # Brightness can go up to 2^8-1 = 255
 

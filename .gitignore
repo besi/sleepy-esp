@@ -52,3 +52,4 @@ fab
 **/sdkconfig.old
 .idea
 **/secrets.py
+/micropython/config.py
