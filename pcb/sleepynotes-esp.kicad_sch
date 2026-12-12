@@ -1302,6 +1302,146 @@
 				)
 			)
 		)
+		(symbol "Regulator_Linear:KF33BDT"
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at -3.81 3.175 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "KF33BDT"
+				(at 0 3.175 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:TO-252-2"
+				(at 0 5.715 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://www.st.com/resource/en/datasheet/kfxx.pdf"
+				(at 0 -1.27 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Positive 500mA 20V Linear Regulator, Fixed Output 3.3V, TO-252 (D-PAK)"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "Voltage Regulator 500mA Positive"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "TO?252*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "KF33BDT_0_1"
+				(rectangle
+					(start -5.08 1.905)
+					(end 5.08 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "KF33BDT_1_1"
+				(pin power_in line
+					(at -7.62 0 0)
+					(length 2.54)
+					(name "VI"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -7.62 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 7.62 0 180)
+					(length 2.54)
+					(name "VO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
 		(symbol "Sensor_Optical:A9050"
 			(pin_numbers hide)
 			(pin_names
@@ -3456,10 +3596,6 @@
 		(uuid "217a909b-47c6-4823-a262-1e7ff1befaf3")
 	)
 	(no_connect
-		(at 111.76 68.58)
-		(uuid "2382e9c7-971e-4128-af71-2478901ce839")
-	)
-	(no_connect
 		(at 63.5 87.63)
 		(uuid "29feb820-9d6c-4410-b5a2-bdfeb44df208")
 	)
@@ -3472,8 +3608,16 @@
 		(uuid "2f3fc9e2-718c-4607-a7f2-dfb06692d0a7")
 	)
 	(no_connect
+		(at 143.51 63.5)
+		(uuid "344265ad-74c5-4b65-8e19-77b7ec3ccb9d")
+	)
+	(no_connect
 		(at 63.5 110.49)
 		(uuid "390522b4-a205-45b8-ba93-f1a0361291e5")
+	)
+	(no_connect
+		(at 111.76 71.12)
+		(uuid "394f5c26-ea2e-4423-8df6-4bd19f0da0e3")
 	)
 	(no_connect
 		(at 138.43 93.98)
@@ -3526,6 +3670,10 @@
 	(no_connect
 		(at 111.76 73.66)
 		(uuid "7f839123-fb50-4f00-9ab3-71dcd3739950")
+	)
+	(no_connect
+		(at 138.43 63.5)
+		(uuid "80276cd8-724a-4929-ab56-c6cef7c43434")
 	)
 	(no_connect
 		(at 63.5 128.27)
@@ -3592,10 +3740,6 @@
 		(uuid "cfbf9ebd-625c-489e-b5bc-d95e4f9024f5")
 	)
 	(no_connect
-		(at 111.76 119.38)
-		(uuid "d0d478e6-c8f8-436a-b2a3-4424e7c2c0c2")
-	)
-	(no_connect
 		(at 33.02 100.33)
 		(uuid "d87f861d-fee3-4fea-a5d1-dfd5a5bf2339")
 	)
@@ -3618,16 +3762,6 @@
 	(no_connect
 		(at 63.5 118.11)
 		(uuid "ffb73467-221c-4251-ad3e-4780eb4a78f9")
-	)
-	(wire
-		(pts
-			(xy 143.51 63.5) (xy 138.43 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0b6f770d-f8f4-4d0c-b594-6fb31b8517d6")
 	)
 	(wire
 		(pts
@@ -3719,6 +3853,25 @@
 		)
 		(uuid "f69ac86c-3697-48cd-807b-b80aacfca582")
 	)
+	(text_box "The 3V3 Volt power pin seems disfunct due to the Piggyback with the Wemos LED Shield\n\nInstead a UA78M33CKVURG3 was soldered directly to the back of the PCB"
+		(exclude_from_sim no)
+		(at 154.305 26.67 0)
+		(size 22.86 24.13)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "4b5fd724-c204-43cc-a542-ec7ff2ae62db")
+	)
 	(text_box "Only RTC IO can be used as a source for external wake\n  source. They are pins: 0,2,4,12-15,25-27,32-39.\n\nSo BUTTON_ANY can wake up the ESP (Using the radio remote)"
 		(exclude_from_sim no)
 		(at 180.34 56.515 0)
@@ -3759,7 +3912,7 @@
 	)
 	(global_label "BUTTON_A"
 		(shape input)
-		(at 111.76 71.12 180)
+		(at 111.76 68.58 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3769,7 +3922,7 @@
 		)
 		(uuid "00fdd8ab-33c5-4b62-b398-dc1d427488dc")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 99.5219 71.12 0)
+			(at 99.5219 68.58 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4320,6 +4473,28 @@
 		(uuid "d502916c-ba4e-4f9d-869f-a333dcd47923")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 97.1028 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "NEOPIXEL_SHIELD"
+		(shape input)
+		(at 111.76 119.38 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d82988fd-ff6e-437c-817c-7f8e59d4fec5")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 92.1439 119.38 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4964,6 +5139,72 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 129.54 44.45 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "32e0879c-6504-4882-80ea-d0b2fec9bdc8")
+		(property "Reference" "#PWR014"
+			(at 129.54 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 129.54 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 129.54 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 129.54 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 129.54 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "679811f0-7334-4710-9902-17ce9d66f90b")
+		)
+		(instances
+			(project "sleepynotes-esp"
+				(path "/7bf6c614-6dcd-404a-8e85-bd3b0e6914ce"
+					(reference "#PWR014")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector:Conn_01x03_Pin")
 		(at 68.58 54.61 270)
 		(unit 1)
@@ -5161,6 +5402,73 @@
 			(project "sleepynotes-esp"
 				(path "/7bf6c614-6dcd-404a-8e85-bd3b0e6914ce"
 					(reference "#PWR021")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 121.92 36.83 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "45f5e397-c0d4-4027-bd19-d584a2b042bc")
+		(property "Reference" "#PWR013"
+			(at 125.73 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+5V"
+			(at 118.11 36.8301 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 121.92 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 121.92 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 121.92 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "e4af2226-12f3-419a-8af9-659af794ade6")
+		)
+		(instances
+			(project "sleepynotes-esp"
+				(path "/7bf6c614-6dcd-404a-8e85-bd3b0e6914ce"
+					(reference "#PWR013")
 					(unit 1)
 				)
 			)
@@ -5494,6 +5802,73 @@
 			(project "sleepynotes-esp"
 				(path "/7bf6c614-6dcd-404a-8e85-bd3b0e6914ce"
 					(reference "#PWR02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 137.16 36.83 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5c2a17e6-5963-4a55-be29-b53339daf159")
+		(property "Reference" "#PWR015"
+			(at 133.35 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 140.97 36.8299 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 137.16 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 137.16 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 137.16 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "f67b815a-07ce-478d-9b70-9037f3d829dd")
+		)
+		(instances
+			(project "sleepynotes-esp"
+				(path "/7bf6c614-6dcd-404a-8e85-bd3b0e6914ce"
+					(reference "#PWR015")
 					(unit 1)
 				)
 			)
@@ -7085,6 +7460,78 @@
 			(project "sleepynotes-esp"
 				(path "/7bf6c614-6dcd-404a-8e85-bd3b0e6914ce"
 					(reference "SW2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Regulator_Linear:KF33BDT")
+		(at 129.54 36.83 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "dfd14102-f318-4019-aed2-011aefb6e84a")
+		(property "Reference" "U5"
+			(at 129.54 30.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "KF33BDT"
+			(at 129.54 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:TO-252-3_TabPin2"
+			(at 129.54 31.115 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.st.com/resource/en/datasheet/kfxx.pdf"
+			(at 129.54 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Positive 500mA 20V Linear Regulator, Fixed Output 3.3V, TO-252 (D-PAK)"
+			(at 129.54 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "7a015316-c010-4832-8b63-b114c39f17fd")
+		)
+		(pin "3"
+			(uuid "c824e870-e024-4f31-95e1-71e6760e10bf")
+		)
+		(pin "1"
+			(uuid "e60d66b2-ca13-422b-84d6-caaeff4c4bb1")
+		)
+		(instances
+			(project ""
+				(path "/7bf6c614-6dcd-404a-8e85-bd3b0e6914ce"
+					(reference "U5")
 					(unit 1)
 				)
 			)
