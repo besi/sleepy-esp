@@ -4,6 +4,43 @@
 
 Take sleepy notes without looking at a screen.
 
+## Pinout of the Micropython ESP
+
+| Function            | GPIO |
+|:--------------------|-----:|
+| HID UART RX         | 16   |
+| HID UART TX         | 17   |
+| Neopixel**          |13,26 |
+| Wireless Button A   |  2   |
+| Wireless Button B   | 19   |
+| Wireless Button C   |  4   |
+| Wireless Button D   | 18   |
+| Wireless Button Any | 32   |
+| I2C SDA             | 14   |
+| I2C SCL             | 33   |
+| SPI CS              | 21   |
+| SPI CLK             | 25   |
+| SPI MOSI            | 22   |
+| SPI MISO            | 27   |
+| LDR                 | 35   |
+| Button 1            | 26   |
+| Button 2            | 36   |
+
+** Square and round respectively
+
+## Hardware versions
+
+The round version utilises a RGB Neopixel Shield ontop of the ESP32.
+
+![](pcb/round.png)
+
+
+The square pcb has the Neopixels mounted on the underside which is facing upwards.
+
+![](pcb/square.png)
+
+
+
 ## Architecture
 
 At the time of writing there does not seem to be a way of implementing a HID host via Bluetooth so the project is split up into two parts:
@@ -47,31 +84,9 @@ The ESP-IDF framework needs to be installed on the system (such as ~/esp-idf).
 This part is written in Micropython and the HID messages are decoded and interpreted. Any on-board peripherals such as RGB-LEDs etc. are managed by this part of the project.
 
 
-## Pinout of the Micropython ESP
+## Development
 
-PCB Version 1.0
-
-| Function            | GPIO |
-|:--------------------|-----:|
-| HID UART RX         | 16   |
-| HID UART TX         | 17   |
-| Neopixel            |13,26 |
-| Wireless Button A   |  2   |
-| Wireless Button B   | 19   |
-| Wireless Button C   |  4   |
-| Wireless Button D   | 18   |
-| Wireless Button Any | 32   |
-| I2C SDA             | 14   |
-| I2C SCL             | 33   |
-| SPI CS              | 21   |
-| SPI CLK             | 25   |
-| SPI MOSI            | 22   |
-| SPI MISO            | 27   |
-| LDR                 | 35   |
-| Button 1            | 26   |
-| Button 2            | 36   |
-
-## Testing the code
+Testing the code
 
     cd micropython
     python -m unittest discover
