@@ -1662,6 +1662,7 @@
 		(property "Reference" "H1"
 			(at 0 -4.2 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "2ebe4d54-5fef-4058-8a8d-0d7f019dc686")
 			(effects
 				(font
@@ -5544,13 +5545,13 @@
 		)
 		(model "${KICAD8_3DMODEL_DIR}/OptoDevice.3dshapes/R_LDR_5.0x4.1mm_P3mm_Vertical.wrl"
 			(offset
-				(xyz -1.5 0 -5.5)
+				(xyz 1.4986 -2.54 -1.27)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz 0 180 0)
 			)
 		)
 	)
@@ -6244,7 +6245,7 @@
 		(uuid "a1ff899d-6acb-44c7-b6f5-ed5e2cffae15")
 	)
 	(gr_text "#294"
-		(at 66.25 84.25 0)
+		(at 82.25 92.5 0)
 		(layer "B.Cu" knockout)
 		(uuid "02b68ed8-34c4-4dfe-a74a-d3295ea8e3af")
 		(effects
