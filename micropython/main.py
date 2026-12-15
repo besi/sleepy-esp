@@ -2,10 +2,12 @@ from time import sleep
 from math import ceil
 from machine import Pin, UART
 from machine import SoftI2C
+from machine import reset
 from hid_parser import Parser
 from neopixel import NeoPixel
 from random import random
 from config import config
+import gc
 
 uart = UART(2, baudrate=115200, tx=Pin(17), rx=Pin(16), timeout=5)
 brightness = 0
@@ -45,7 +47,12 @@ while True:
                 p.put(line)
                 s = p.read()
                 s = s.replace('{SPACE}', ' ')
-                if s=='{ESC}':
+                if len(text) > 100:
+                    log('notes.txt', text)
+                    text = ''
+                    gc.collect()
+                    print("Saving to disk...")
+                if s=='{ESC}' :
                     log('notes.txt', "\n" + text)
                     text = ''
                     brightness = 0
@@ -70,16 +77,24 @@ while True:
                     s = ''
                 elif s == '{ENTER}':
                     log('notes.txt', "\n" + text)
-                    print("")
                     s = ''
                     text = ''
+                    gc.collect()
 
                 text += s
-                print(s, end='')
         sleep(.2)
+    except MemoryError as e:
+        gc.collect()
+        log('notes.txt', "\n" + text)
+        log("error.log",f"\nERROR {e} --- text: {text[0:20]}...")
+
+        template = "An exception of type {0} occurred. Arguments:\n{1!r}"
+        message = template.format(type(e).__name__, e.args)
+        print(message)
+        print("FORCE RESET")
+        reset() # can't recover from the excption so reset the device
 
     except Exception as e:
         print(f"ERROR {e}")
-        log("error.log",f"\nERROR {e} --- text: {text}")
+        log("error.log",f"\nERROR {e} --- text: {text[0:20]}...")
         log('notes.txt', "\n" + text)
-
