@@ -52,7 +52,7 @@ import gc
 gc.collect()
 
 print(wlan.ifconfig()[0])
-import webrepl
-webrepl.start()
+#import webrepl
+#webrepl.start()
 
 
