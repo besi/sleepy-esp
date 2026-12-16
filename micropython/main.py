@@ -19,6 +19,14 @@ p = Parser()
 
 text = ''
 
+
+def reset_esp():
+    print("FORCE RESET")
+    led.fill((128,0,0))
+    led.write()
+    reset()
+
+
 def log(file,text):
     with open(file, 'a') as pf:
         pf.write(text)
@@ -91,8 +99,7 @@ while True:
         template = "An exception of type {0} occurred. Arguments:\n{1!r}"
         message = template.format(type(e).__name__, e.args)
         print(message)
-        print("FORCE RESET")
-        reset() # can't recover from the excption so reset the device
+        reset_esp() # can't recover from the excption so reset the device
 
     except Exception as e:
         print(f"ERROR {e}")
