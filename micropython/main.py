@@ -1,6 +1,6 @@
 from time import sleep
 from math import ceil
-from machine import Pin, UART
+from machine import Pin, UART, ADC
 from machine import SoftI2C
 from machine import reset
 from hid_parser import Parser
@@ -10,8 +10,10 @@ from config import config
 import gc
 
 uart = UART(2, baudrate=115200, tx=Pin(17), rx=Pin(16), timeout=5)
-brightness = 0
 led = NeoPixel(Pin(config.neopixel_pin),config.neopixel_count)
+ldr = ADC(config.ldr_pin)
+
+brightness = 0
 
 max_brightness = 8 # Brightness can go up to 2^8-1 = 255
 
@@ -42,6 +44,8 @@ def setBrightness(delta = 0):
     led.fill((r,g,b))
     led.write()
 
+def ambientBrightness():
+    return max(2,4 - int(min(500/((ldr.read()+1)),4)))
 
 setBrightness(0)
 
@@ -68,7 +72,7 @@ while True:
                     s = ''
                 elif s == '{F5}':
                     v = round(random())
-                    brightness = max(1, brightness)
+                    brightness = max(ambientBrightness(), brightness)
                     yes = v * (2 ** brightness-1)
                     no = (1-v) * (2 ** brightness-1)
                     led.fill((no,yes,0))
