@@ -41,6 +41,9 @@ class Parser(object):
         bytes = list(map(lambda i: int(i, 16) if i != '00' else None, strings))
 
         modifier = bytes[0]
+        if modifier == 8:
+            self.result += '{EJECT}'
+            return 
 
         keys = bytes[1:]  # ignore modifier byte
         keys = [x for x in keys if x is not None]  # skip empty entries
