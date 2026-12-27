@@ -70,7 +70,7 @@ while True:
                     brightness = 0
                     setBrightness()
                     s = ''
-                elif s == '{F5}':
+                elif '{EJECT}' in s:
                     v = round(random())
                     brightness = max(ambientBrightness(), brightness)
                     yes = v * (2 ** brightness-1)
