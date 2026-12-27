@@ -27,10 +27,10 @@ while False:
 
 
 ### LDR
-
+from config import config
 from machine import ADC, Pin
 from time import sleep
-adc = ADC(Pin(35))
+adc = ADC(config.ldr_pin)
 
 while False:
     print(adc.read())
